@@ -1,0 +1,11 @@
+{
+  "name": "form-whisperer",
+  "owner": { "name": "Liron Sher" },
+  "plugins": [
+    {
+      "name": "form-whisperer",
+      "source": "./",
+      "description": "Fill in any paper or PDF form by conversation, and find the benefits hidden in its small print."
+    }
+  ]
+}

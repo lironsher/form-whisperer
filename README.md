@@ -14,7 +14,15 @@ Forms are a wall for many people: older people, new immigrants, people with low 
 4. **Looks things up.** If you do not remember your postal code, it searches for it from your address.
 5. **Tells you what happens next.** What to sign, what to attach, who to hand it to — taken from the form's own instructions. Then you print the original form, filled in.
 
-## Run it
+## Use it as a Claude Code skill
+
+```
+/plugin install form-whisperer --marketplace lironsher/form-whisperer
+```
+
+Then share a form with Claude and ask for help filling it in. The skill works in two ways: in conversation, with nothing to set up (Claude reads the form, interviews you, and gives you a sheet of what to write in each box), or by starting the app below for answers written onto the original form.
+
+## Run the app
 
 ```bash
 npm install

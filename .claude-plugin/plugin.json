@@ -1,0 +1,17 @@
+{
+  "name": "form-whisperer",
+  "description": "Fill in any paper or PDF form by conversation: reads a form it has never seen, asks simple questions, finds the benefits hidden in the small print, and writes the answers onto the original form.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Liron Sher",
+    "url": "https://github.com/lironsher"
+  },
+  "homepage": "https://github.com/lironsher/form-whisperer",
+  "repository": "https://github.com/lironsher/form-whisperer",
+  "keywords": [
+    "accessibility",
+    "forms",
+    "pdf",
+    "hebrew"
+  ]
+}
