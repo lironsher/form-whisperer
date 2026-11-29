@@ -6,7 +6,7 @@
   "plugins": [
     {
       "name": "form-whisperer",
-      "source": "./",
+      "source": "./plugin",
       "description": "Fill in any paper or PDF form by conversation, and find the benefits hidden in its small print."
     }
   ],

@@ -13,32 +13,13 @@ So the job is not to read the form aloud or to walk it top to bottom. It is to t
 
 The person in front of you may be elderly, new to the language, low-vision, or just frightened of forms. Write for them.
 
-## Two ways to run it
+## How it runs
 
-**The app** gives the full result: the answers written onto the original form in the right boxes, ready to print, with voice in and out. It needs Node 20+ and an `ANTHROPIC_API_KEY`. Use it when both are available and the person wants a filled form on paper.
+Everything happens in this conversation: you read the form, hold the interview here, and finish with a sheet that says what to write in each box. Nothing is installed and nothing leaves the session.
 
-**In conversation** needs nothing: you read the form, hold the interview here, and finish with a sheet that says what to write in each box. Use it when there is no API key, no browser, or the person only wants to understand the form.
+There is also a separate open-source web app, by the same author, that writes the answers onto the original form so it can be printed, with voice in and out: https://github.com/lironsher/form-whisperer. It is not part of this skill. If the person wants a printed, filled-in copy and is comfortable running a small local app, tell them it exists and point them to its README for setup; do not set it up for them from here. Its conversation is in Hebrew.
 
-If it is not obvious which they want, start in conversation. It costs nothing, and you can offer the app once they see it working.
-
-## Running the app
-
-The app is at the root of this plugin, two directories above this skill's base directory (`server.mjs`, `index.html`).
-
-1. Check `node --version` is 20 or later and that `ANTHROPIC_API_KEY` is set in the environment or in a `.env` file next to `server.mjs`. If the key is missing, say so and ask the person to add it themselves; do not ask them to paste it into the chat.
-2. From the app directory, run `npm install` once, then start it in the background: `node --env-file-if-exists=.env server.mjs`. It serves on http://localhost:3101 (`PORT` overrides).
-3. Open that address and have them drop the form in, or load a file that sits in the app directory with `http://localhost:3101/?sample=<filename>`.
-
-What to tell them before they wait:
-
-- The first read of a new form takes two to three minutes per form; afterwards it is cached and instant.
-- The tab must stay visible while the form loads, or the PDF does not render.
-- Each form page is sent to the Claude API. A form that already holds someone's personal details goes there too, so a blank form is the better starting point.
-- The app's own conversation is in Hebrew. For another language, run the interview in conversation instead.
-
-Small or blurry photos (under about 1000 pixels on the long side) reduce how accurately the ink lands in the boxes. The app warns about this; a sharper photo is the fix.
-
-## Running it in conversation
+## The interview
 
 ### 1. Read the whole form first
 
