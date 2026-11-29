@@ -13,5 +13,6 @@
     "forms",
     "pdf",
     "hebrew"
-  ]
+  ],
+  "license": "MIT"
 }
