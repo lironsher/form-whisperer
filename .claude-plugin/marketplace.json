@@ -6,7 +6,10 @@
   "plugins": [
     {
       "name": "form-whisperer",
-      "source": "./plugin",
+      "source": {
+        "source": "github",
+        "repo": "lironsher/form-whisperer-skill"
+      },
       "description": "Fill in any paper or PDF form by conversation, and find the benefits hidden in its small print."
     }
   ],

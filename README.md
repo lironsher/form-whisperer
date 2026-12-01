@@ -20,7 +20,7 @@ Forms are a wall for many people: older people, new immigrants, people with low 
 /plugin install form-whisperer --marketplace lironsher/form-whisperer
 ```
 
-Then share a form with Claude and ask for help filling it in. The skill lives in `plugin/` and works entirely in conversation, with nothing to set up: Claude reads the form, interviews you, and gives you a sheet of what to write in each box, what you are entitled to, and the next steps. It runs no code. For answers written onto the original form, run the app below.
+Then share a form with Claude and ask for help filling it in. The skill lives in its own repository, [form-whisperer-skill](https://github.com/lironsher/form-whisperer-skill), and works entirely in conversation, with nothing to set up: Claude reads the form, interviews you, and gives you a sheet of what to write in each box, what you are entitled to, and the next steps. It runs no code. For answers written onto the original form, run the app below.
 
 ## Run the app
 
